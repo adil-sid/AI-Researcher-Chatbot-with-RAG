@@ -1,0 +1,7 @@
+langchain
+langchain_community
+langchain_core
+langchain_ollama
+langchain_groq
+faiss-cpu
+pdfplumber
